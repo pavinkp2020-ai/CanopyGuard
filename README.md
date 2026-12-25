@@ -61,7 +61,7 @@ Operational priority answers **“what should the team review first?”** It is 
 - Recharts for data visualisation
 - Three.js / React Three Fiber and Drei for 3D experiences
 - GSAP and Motion for interface and scroll animation
-- Lucide icons
+- Lucide developer icons
 
 ### Backend and data
 

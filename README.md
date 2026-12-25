@@ -265,3 +265,5 @@ CanopyGuard is built with the open-source libraries and infrastructure listed in
 ---
 
 *Built as a climate-tech prototype to make urban tree observations more actionable, field work more traceable, and environmental information easier to explore.*
+
+- **Contributor:** Pavin K Pradeep
